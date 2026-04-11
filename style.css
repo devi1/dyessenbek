@@ -242,6 +242,8 @@ body::after {
   width: 48px;
   image-rendering: pixelated;
   transform: scale(1.2);
+  border-radius: 4px;
+  margin-bottom: 4px;
 }
 
 .icon span {

@@ -1127,7 +1127,7 @@ damiryessenbek@gmail.com
 `,
 
 ru: `
-<div class="txt-title">ДАММИР ЕСЕНБЕК</div>
+<div class="txt-title">ДАМИР ЕСЕНБЕК</div>
 
 <div class="txt-section">КОНТАКТЫ</div>
 <span class="highlight">+7 (747) 5401306</span> — предпочтительный способ связи • Telegram / WhatsApp  
@@ -1225,7 +1225,7 @@ damiryessenbek@gmail.com
 `,
 
 kz: `
-<div class="txt-title">ДАМЫР ЕСЕНБЕК</div>
+<div class="txt-title">ДАМИР ЕСЕНБЕК</div>
 
 <div class="txt-section">БАЙЛАНЫС</div>
 <span class="highlight">+7 (747) 5401306</span> — байланыс • Telegram / WhatsApp  
